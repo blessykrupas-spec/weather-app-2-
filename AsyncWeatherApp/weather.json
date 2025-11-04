@@ -1,0 +1,18 @@
+{
+  "location": {
+    "city": "Bengaluru",
+    "country": "IN"
+  },
+  "current": {
+    "temperature_c": 25.2,
+    "condition": "Mostly Cloudy",
+    "humidity": 72,
+    "wind_kmph": 12
+  },
+  "forecast": [
+    { "day": "Tue", "min_c": 20, "max_c": 27, "condition": "Cloudy" },
+    { "day": "Wed", "min_c": 19, "max_c": 26, "condition": "Light Rain" },
+    { "day": "Thu", "min_c": 18, "max_c": 25, "condition": "Thunderstorms" }
+  ]
+}
+
